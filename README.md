@@ -27,5 +27,3 @@ Descarga o clona el repositorio y abre `index.html` en un navegador. No es neces
 El formulario de contacto es visual: su acción está vacía y el botón no está conectado a un servicio de envío. Para recibir mensajes habría que implementar esa integración. El mapa usa Google Maps; en la demo aparece un aviso de carga, por lo que conviene revisar la configuración y la clave de la API.
 
 Para adaptar el proyecto, edita los textos y enlaces en `index.html`, los colores y la distribución en `style.css`, y las interacciones o coordenadas del mapa en `index.js`. Sustituye las imágenes externas si quieres utilizar recursos propios.
-
-La portada del sitio menciona a ThemeWagon como distribuidor de la plantilla.
